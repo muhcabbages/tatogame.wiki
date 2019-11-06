@@ -3,6 +3,7 @@ Leave the goopy arms of the Mother Mud and journey across the forbidding wildern
 
 ## Gameplay
  * [Your Character Sheet And You](characters)
+ * [Leveling Up](leveling)
  * **Player Classes**
    * [Potato](class_potato)
 
