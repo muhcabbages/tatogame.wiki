@@ -8,4 +8,4 @@ Leave the goopy arms of the Mother Mud and journey across the forbidding wildern
    * [Potato](class_potato)
 
 ## Adventures
- * [The Potato Patch](adv_patch)
+ * [The Potato Patch](adv_patch) - the first (and only) Sacred Garden found in the [Realm of Thud](place_thud)
