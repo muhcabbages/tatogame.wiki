@@ -2,10 +2,10 @@
 Leave the goopy arms of the Mother Mud and journey across the forbidding wilderness of a fallen Eden.
 
 ## Gameplay
- * [Your Character Sheet And You](characters)
- * [Leveling Up](leveling)
+ * [Your Character Sheet And You](Player Characters)
+ * [Leveling Up](Leveling)
  * **Player Classes**
    * [Potato](Class%3A-Potato)
 
 ## Adventures
- * [The Potato Patch](adv_patch) - the first (and only) Sacred Garden found in the [Realm of Thud](place_thud)
+ * [The Potato Patch](Adventure%3A-The-Potato-Patch) - the first (and only) [Sacred Garden](Sacred-Gardens) found in the [Realm of Thud](Location%3A-The-Realm-of-Thud)
