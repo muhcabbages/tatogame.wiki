@@ -2,7 +2,7 @@
 Leave the goopy arms of the Mother Mud and journey across the forbidding wilderness of a fallen Eden.
 
 ## Gameplay
- * [Your Character Sheet And You](Player Characters)
+ * [Your Character Sheet And You](Player-Characters)
  * [Leveling Up](Leveling)
  * **Player Classes**
    * [Potato](Class%3A-Potato)
