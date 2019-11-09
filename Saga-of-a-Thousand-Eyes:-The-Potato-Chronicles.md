@@ -5,7 +5,7 @@ Leave the goopy arms of the Mother Mud and journey across the forbidding wildern
  * [Leveling Up](Leveling)
  * **Player Classes**
    * [Potato](Class%3A-Potato)
-   * [Wizard](Class%3A-Wizard)
+   * [Weeb](Class%3A-Weeb
    * [Duelist](Class%3A-Duelist)
    * [Soldier](Class%3A-Soldier)
 
